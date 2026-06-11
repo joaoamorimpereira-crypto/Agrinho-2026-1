@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Agro Forte, Futuro Sustentável: explore o equilíbrio entre produção agrícola e preservação ambiental. Site participante do Concurso Agrinho 2026." />
+    <meta name="keywords" content="agrinho, agricultura sustentável, meio ambiente, futuro sustentável, Paraná, agronegócio" />
+    <meta property="og:title" content="Agro Forte, Futuro Sustentável | Agrinho 2026" />
+    <meta property="og:description" content="O equilíbrio entre produção agrícola e preservação ambiental é o caminho para um futuro melhor." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Agro Forte, Futuro Sustentável | Agrinho 2026" />
+    <meta name="robots" content="index, follow" />
+    <!-- Tag obrigatória do Concurso Agrinho 2026 -->
+    <meta name="agrinho" content="2026" />
+    <title>Agro Forte, Futuro Sustentável | Agrinho 2026</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;1,300&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+
+    <!-- CABEÇALHO / NAVEGAÇÃO -->
+    <header class="header" id="header">
+      <nav class="nav" role="navigation" aria-label="Menu principal">
+        <a href="#inicio" class="nav__logo" aria-label="Ir para o início">
+          <span class="nav__logo-leaf" aria-hidden="true">🌿</span>
+          <span class="nav__logo-text">AgroFuturo</span>
+        </a>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav__menu" id="navMenu" role="list">
+          <li><a href="#sobre" class="nav__link">O Problema</a></li>
+          <li><a href="#dados" class="nav__link">Dados</a></li>
+          <li><a href="#equilibrio" class="nav__link">Equilíbrio</a></li>
+          <li><a href="#praticas" class="nav__link">Práticas</a></li>
+          <li><a href="#futuro" class="nav__link">Futuro</a></li>
+          <li><a href="#quiz" class="nav__link nav__link--cta">Quiz</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="conteudo-principal">
+
+      <!-- ========== SEÇÃO HERO ========== -->
+      <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+        <div class="hero__bg" aria-hidden="true">
+          <div class="hero__bg-circle hero__bg-circle--1"></div>
+          <div class="hero__bg-circle hero__bg-circle--2"></div>
+          <div class="hero__bg-wave"></div>
+        </div>
+        <div class="container hero__container">
+          <div class="hero__text">
+            <p class="hero__badge">✦ Concurso Agrinho 2026</p>
+            <h1 class="hero__title" id="hero-titulo">
+              Agro <em class="hero__title-em">Forte</em>,<br />
+              Futuro <em class="hero__title-em">Sustentável</em>
+            </h1>
+            <p class="hero__subtitle">
+              O equilíbrio entre produção agrícola e preservação ambiental
+              é o maior desafio — e a maior oportunidade — da nossa geração.
+            </p>
+            <div class="hero__actions">
+              <a href="#sobre" class="btn btn--primary">Explorar o Tema</a>
+              <a href="#quiz" class="btn btn--ghost">Fazer o Quiz →</a>
+            </div>
+          </div>
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__scene">
+              <div class="scene__sky">
+                <span class="scene__sun">☀️</span>
+                <span class="scene__cloud cloud--a">☁️</span>
+                <span class="scene__cloud cloud--b">☁️</span>
+              </div>
+              <div class="scene__land">
+                <span class="scene__item item--tree">🌳</span>
+                <span class="scene__item item--wheat">🌾</span>
+                <span class="scene__item item--sprout">🌱</span>
+                <span class="scene__item item--tractor">🚜</span>
+              </div>
+              <div class="scene__ground"></div>
+            </div>
+          </div>
+        </div>
+        <a href="#sobre" class="hero__scroll" aria-label="Rolar para baixo">
+          <span class="hero__scroll-arrow" aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <!-- ========== SEÇÃO O PROBLEMA ========== -->
+      <section class="section section--light" id="sobre" aria-labelledby="sobre-titulo">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__tag">O Desafio</span>
+            <h2 class="section__title" id="sobre-titulo">O Campo e o Planeta em Tensão</h2>
+            <p class="section__desc">
+              O Brasil é uma das maiores potências agrícolas do mundo.
+              Mas esse crescimento tem um custo ambiental que não podemos ignorar.
+            </p>
+          </header>
+          <div class="cards-grid">
+            <article class="card card--problem" tabindex="0">
+              <div class="card__icon" aria-hidden="true">🌍</div>
+              <h3 class="card__title">Desmatamento</h3>
+              <p class="card__text">
+                A expansão agrícola é responsável por grande parte do desmatamento em biomas como o Cerrado e a Amazônia, ameaçando ecossistemas únicos no planeta.
+              </p>
+            </article>
+            <article class="card card--problem" tabindex="0">
+              <div class="card__icon" aria-hidden="true">💧</div>
+              <h3 class="card__title">Recursos Hídricos</h3>
+              <p class="card__text">
+                A irrigação intensiva e o uso inadequado de agroquímicos comprometem rios, aquíferos e a qualidade da água para toda a população brasileira.
+              </p>
+            </article>
+            <article class="card card--problem" tabindex="0">
+              <div class="card__icon" aria-hidden="true">🐦</div>
+              <h3 class="card__title">Biodiversidade</h3>
+              <p class="card__text">
+                A monocultura em larga escala reduz a biodiversidade, tornando o campo mais vulnerável a pragas, doenças e às mudanças climáticas.
+              </p>
+            </article>
+            <article class="card card--problem" tabindex="0">
+              <div class="card__icon" aria-hidden="true">🌡️</div>
+              <h3 class="card__title">Mudanças Climáticas</h3>
+              <p class="card__text">
+                A agricultura emite metano, óxido nitroso e CO₂. Ao mesmo tempo, as próprias mudanças do clima ameaçam a produtividade das lavouras.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SEÇÃO DADOS ========== -->
+      <section class="section section--green" id="dados" aria-labelledby="dados-titulo">
+        <div class="container">
+          <header class="section__header section__header--light">
+            <span class="section__tag section__tag--light">Em Números</span>
+            <h2 class="section__title section__title--light" id="dados-titulo">A Realidade do Agronegócio Brasileiro</h2>
+          </header>
+          <div class="stats-grid" id="statsGrid">
+            <article class="stat" aria-label="24% do PIB brasileiro é o agronegócio">
+              <span class="stat__number js-counter" data-target="24" data-suffix="%">0%</span>
+              <p class="stat__label">do PIB brasileiro é o agronegócio</p>
+            </article>
+            <article class="stat" aria-label="3° maior exportador agrícola do mundo">
+              <span class="stat__number js-counter" data-target="3" data-prefix="Nº ">Nº 0</span>
+              <p class="stat__label">maior exportador agrícola do mundo</p>
+            </article>
+            <article class="stat" aria-label="68 milhões de hectares de biomas ameaçados">
+              <span class="stat__number js-counter" data-target="68" data-suffix="M ha">0M ha</span>
+              <p class="stat__label">de biomas nativos sob pressão</p>
+            </article>
+            <article class="stat" aria-label="30% de emissões reduzíveis com práticas sustentáveis">
+              <span class="stat__number js-counter" data-target="30" data-suffix="%">0%</span>
+              <p class="stat__label">de emissões reduzíveis com sustentabilidade</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SEÇÃO EQUILÍBRIO ========== -->
+      <section class="section section--light" id="equilibrio" aria-labelledby="equilibrio-titulo">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__tag">A Solução</span>
+            <h2 class="section__title" id="equilibrio-titulo">Produzir Sem Destruir</h2>
+            <p class="section__desc">
+              O equilíbrio não é escolher entre comida e natureza — é reaprender a produzir em harmonia com o planeta.
+            </p>
+          </header>
+
+          <div class="balance">
+            <div class="balance__side balance__side--agro">
+              <div class="balance__icon" aria-hidden="true">🚜</div>
+              <h3 class="balance__title">Produção Agrícola</h3>
+              <ul class="balance__list">
+                <li>Segurança alimentar nacional</li>
+                <li>Geração de empregos e renda</li>
+                <li>Exportações e divisas</li>
+                <li>Desenvolvimento do interior</li>
+              </ul>
+            </div>
+            <div class="balance__center" aria-hidden="true">
+              <div class="balance__scale">⚖️</div>
+              <p class="balance__word">EQUILÍBRIO</p>
+            </div>
+            <div class="balance__side balance__side--nature">
+              <div class="balance__icon" aria-hidden="true">🌿</div>
+              <h3 class="balance__title">Meio Ambiente</h3>
+              <ul class="balance__list">
+                <li>Preservação de biomas</li>
+                <li>Água limpa para todos</li>
+                <li>Qualidade do ar e do solo</li>
+                <li>Biodiversidade protegida</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline" aria-label="Linha do tempo da agricultura sustentável no Brasil">
+            <h3 class="timeline__heading">A Evolução do Campo Sustentável</h3>
+            <ol class="timeline__list" role="list">
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <time class="timeline__year" datetime="1990">Anos 1990</time>
+                  <p>Surgem os primeiros estudos sobre agricultura orgânica e sistemas agroflorestais no Brasil.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <time class="timeline__year" datetime="2000">Anos 2000</time>
+                  <p>O Código Florestal é revisado; nascem programas como o ABC — Agricultura de Baixo Carbono.</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <time class="timeline__year" datetime="2010">Anos 2010</time>
+                  <p>Expansão do Plano ABC e crescente adoção da Integração Lavoura-Pecuária-Floresta (ILPF).</p>
+                </div>
+              </li>
+              <li class="timeline__item">
+                <div class="timeline__dot" aria-hidden="true"></div>
+                <div class="timeline__content">
+                  <time class="timeline__year" datetime="2020">2020–2026</time>
+                  <p>Tecnologia e inovação aceleram: drones, sensores, IA e biotecnologia a serviço do campo sustentável.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SEÇÃO PRÁTICAS SUSTENTÁVEIS ========== -->
+      <section class="section section--cream" id="praticas" aria-labelledby="praticas-titulo">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__tag">Na Prática</span>
+            <h2 class="section__title" id="praticas-titulo">Práticas que Transformam o Campo</h2>
+            <p class="section__desc">
+              Agricultores ao redor do Brasil já provam que é possível produzir mais cuidando do planeta.
+            </p>
+          </header>
+
+          <div class="tabs" role="tablist" aria-label="Práticas sustentáveis">
+            <button class="tab-btn tab-btn--active" role="tab" aria-selected="true" aria-controls="panel-ilpf" id="tab-ilpf" data-tab="ilpf">ILPF</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-organico" id="tab-organico" data-tab="organico">Orgânico</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-agrofloresta" id="tab-agrofloresta" data-tab="agrofloresta">Agrofloresta</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-plantio" id="tab-plantio" data-tab="plantio">Plantio Direto</button>
+            <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-irrigacao" id="tab-irrigacao" data-tab="irrigacao">Irrigação</button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel" id="panel-ilpf" role="tabpanel" aria-labelledby="tab-ilpf">
+              <div class="practice">
+                <div class="practice__emoji" aria-hidden="true">🌾🐄🌳</div>
+                <div class="practice__info">
+                  <h3 class="practice__title">Integração Lavoura-Pecuária-Floresta (ILPF)</h3>
+                  <p class="practice__desc">Sistema que combina culturas agrícolas, criação de animais e árvores na mesma área. Aumenta a produtividade, recupera solos degradados e sequestra carbono da atmosfera, combatendo as mudanças climáticas.</p>
+                  <div class="practice__tags">
+                    <span class="tag tag--green">+Produtividade</span>
+                    <span class="tag tag--green">+Solo saudável</span>
+                    <span class="tag tag--green">−Emissões CO₂</span>
+                    <span class="tag tag--green">+Biodiversidade</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel tab-panel--hidden" id="panel-organico" role="tabpanel" aria-labelledby="tab-organico">
+              <div class="practice">
+                <div class="practice__emoji" aria-hidden="true">🥦🌿🐛</div>
+                <div class="practice__info">
+                  <h3 class="practice__title">Agricultura Orgânica</h3>
+                  <p class="practice__desc">Produção sem agrotóxicos ou adubos sintéticos, utilizando insumos naturais e controle biológico de pragas. Preserva a saúde do solo, da água e do consumidor final, e agrega valor ao produto.</p>
+                  <div class="practice__tags">
+                    <span class="tag tag--green">Sem agrotóxicos</span>
+                    <span class="tag tag--green">+Saúde humana</span>
+                    <span class="tag tag--green">+Solo vivo</span>
+                    <span class="tag tag--green">+Valor agregado</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel tab-panel--hidden" id="panel-agrofloresta" role="tabpanel" aria-labelledby="tab-agrofloresta">
+              <div class="practice">
+                <div class="practice__emoji" aria-hidden="true">🌳🍌🌱</div>
+                <div class="practice__info">
+                  <h3 class="practice__title">Sistemas Agroflorestais</h3>
+                  <p class="practice__desc">Combinação de espécies arbóreas com culturas alimentares, imitando a estrutura das florestas naturais. Protege o solo, retém água no subsolo, abriga fauna e produz alimentos variados ao longo do ano.</p>
+                  <div class="practice__tags">
+                    <span class="tag tag--green">Imita a floresta</span>
+                    <span class="tag tag--green">+Água no solo</span>
+                    <span class="tag tag--green">+Fauna silvestre</span>
+                    <span class="tag tag--green">Resistente</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel tab-panel--hidden" id="panel-plantio" role="tabpanel" aria-labelledby="tab-plantio">
+              <div class="practice">
+                <div class="practice__emoji" aria-hidden="true">🌱🔄♻️</div>
+                <div class="practice__info">
+                  <h3 class="practice__title">Plantio Direto e Rotação de Culturas</h3>
+                  <p class="practice__desc">Semear sem revolver o solo preserva sua estrutura, matéria orgânica e microrganismos benéficos. A rotação de culturas quebra ciclos de pragas, doenças e enriquece naturalmente o solo entre safras.</p>
+                  <div class="practice__tags">
+                    <span class="tag tag--green">−Erosão do solo</span>
+                    <span class="tag tag--green">+Carbono no solo</span>
+                    <span class="tag tag--green">−Custo</span>
+                    <span class="tag tag--green">−Pragas</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="tab-panel tab-panel--hidden" id="panel-irrigacao" role="tabpanel" aria-labelledby="tab-irrigacao">
+              <div class="practice">
+                <div class="practice__emoji" aria-hidden="true">💧📡🌊</div>
+                <div class="practice__info">
+                  <h3 class="practice__title">Irrigação Inteligente</h3>
+                  <p class="practice__desc">Uso de sensores de umidade, dados meteorológicos e automação para aplicar exatamente a quantidade de água necessária. Pode economizar até 50% de água comparado à irrigação convencional, sem reduzir a produção.</p>
+                  <div class="practice__tags">
+                    <span class="tag tag--green">−50% água</span>
+                    <span class="tag tag--green">+Precisão</span>
+                    <span class="tag tag--green">+Produtividade</span>
+                    <span class="tag tag--green">Tecnologia</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SEÇÃO FUTURO ========== -->
+      <section class="section section--dark" id="futuro" aria-labelledby="futuro-titulo">
+        <div class="container">
+          <header class="section__header section__header--light">
+            <span class="section__tag section__tag--light">O Amanhã</span>
+            <h2 class="section__title section__title--light" id="futuro-titulo">O Futuro que Queremos Cultivar</h2>
+            <p class="section__desc section__desc--light">
+              A tecnologia, a juventude e a consciência ambiental são as sementes de uma nova era para o campo brasileiro.
+            </p>
+          </header>
+          <div class="future-grid">
+            <article class="future-card" tabindex="0">
+              <div class="future-card__icon" aria-hidden="true">🤖</div>
+              <h3 class="future-card__title">Agro 4.0</h3>
+              <p class="future-card__text">Drones, inteligência artificial e sensores conectados monitoram lavouras em tempo real, reduzindo desperdícios e maximizando a eficiência produtiva.</p>
+            </article>
+            <article class="future-card" tabindex="0">
+              <div class="future-card__icon" aria-hidden="true">☀️</div>
+              <h3 class="future-card__title">Energia Renovável</h3>
+              <p class="future-card__text">Fazendas que geram sua própria energia solar e eólica, tornando-se autossuficientes e contribuindo ativamente para a descarbonização da economia.</p>
+            </article>
+            <article class="future-card" tabindex="0">
+              <div class="future-card__icon" aria-hidden="true">🧬</div>
+              <h3 class="future-card__title">Biotecnologia Verde</h3>
+              <p class="future-card__text">Variedades mais resistentes a secas e pragas, desenvolvidas com ciência, que produzem mais com menos água, terra e insumos químicos.</p>
+            </article>
+            <article class="future-card" tabindex="0">
+              <div class="future-card__icon" aria-hidden="true">🧑‍🌾</div>
+              <h3 class="future-card__title">Jovens no Campo</h3>
+              <p class="future-card__text">A nova geração traz inovação, conectividade e consciência ambiental, reinventando o que significa cuidar da terra e alimentar o Brasil.</p>
+            </article>
+          </div>
+          <div class="cta-box">
+            <h3 class="cta-box__title">Você Também Faz Parte da Solução</h3>
+            <p class="cta-box__text">
+              Cada escolha de consumo consciente, cada horta em casa e cada conversa sobre sustentabilidade contribui para um campo mais justo e um planeta mais saudável.
+            </p>
+            <a href="#quiz" class="btn btn--primary">Testar meus conhecimentos</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SEÇÃO QUIZ ========== -->
+      <section class="section section--quiz" id="quiz" aria-labelledby="quiz-titulo">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__tag">Quiz Interativo</span>
+            <h2 class="section__title" id="quiz-titulo">O Quanto Você Sabe sobre Agro Sustentável?</h2>
+            <p class="section__desc">Responda 5 perguntas e descubra seu nível de conhecimento sobre o campo e o meio ambiente!</p>
+          </header>
+
+          <div class="quiz" id="quizApp" role="region" aria-live="polite" aria-label="Quiz interativo">
+
+            <!-- Tela inicial do quiz -->
+            <div class="quiz__intro" id="quizIntro">
+              <div class="quiz__intro-icon" aria-hidden="true">🌱</div>
+              <h3 class="quiz__intro-title">Pronto para o desafio?</h3>
+              <p class="quiz__intro-desc">São <strong>5 perguntas</strong> sobre agricultura sustentável e meio ambiente. Escolha a resposta correta e veja seu resultado no final!</p>
+              <button class="btn btn--primary quiz__start-btn" id="quizStart">
+                Começar Quiz →
+              </button>
+            </div>
+
+            <!-- Progresso (oculto até iniciar) -->
+            <div class="quiz__progress" id="quizProgress" style="display:none">
+              <div class="quiz__bar-wrap">
+                <div class="quiz__bar" id="quizBar" style="width: 0%"></div>
+              </div>
+              <span class="quiz__progress-label" id="quizLabel">Pergunta 1 de 5</span>
+            </div>
+
+            <!-- Perguntas (oculto até iniciar) -->
+            <div id="quizScreen" style="display:none">
+              <p class="quiz__question" id="quizQuestion"></p>
+              <div class="quiz__options" id="quizOptions" role="group" aria-label="Opções de resposta"></div>
+              <button class="btn btn--primary quiz__next" id="quizNext" style="display:none" aria-label="Ir para a próxima pergunta">
+                Próxima Pergunta →
+              </button>
+            </div>
+
+            <!-- Resultado (oculto até terminar) -->
+            <div class="quiz__result" id="quizResult" style="display:none" role="region" aria-label="Resultado do quiz">
+              <p class="quiz__result-emoji" id="quizResultEmoji" aria-hidden="true"></p>
+              <h3 class="quiz__result-title" id="quizResultTitle"></h3>
+              <p class="quiz__result-score" id="quizResultScore"></p>
+              <p class="quiz__result-msg" id="quizResultMsg"></p>
+              <button class="btn btn--outline quiz__restart" id="quizRestart">Jogar Novamente</button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="footer" role="contentinfo">
+      <div class="container footer__content">
+        <div class="footer__brand">
+          <p class="footer__logo" aria-label="Logo AgroFuturo">🌿 AgroFuturo</p>
+          <p class="footer__tagline">Agro Forte, Futuro Sustentável</p>
+          <p class="footer__sub">Participante do Concurso Agrinho 2026<br>Subcategoria 3: Programação Front-End</p>
+        </div>
+        <nav class="footer__nav" aria-label="Navegação do rodapé">
+          <h4 class="footer__nav-title">Seções</h4>
+          <ul role="list">
+            <li><a href="#sobre">O Problema</a></li>
+            <li><a href="#dados">Dados</a></li>
+            <li><a href="#equilibrio">Equilíbrio</a></li>
+            <li><a href="#praticas">Práticas</a></li>
+            <li><a href="#futuro">Futuro</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+          </ul>
+        </nav>
+        <div class="footer__about">
+          <h4 class="footer__nav-title">Sobre o Projeto</h4>
+          <p>Tema: <strong>Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente</strong></p>
+          <p>Concurso Agrinho 2026 — Rede Estadual do Paraná</p>
+          <p>Tecnologias: HTML5 · CSS3 · JavaScript</p>
+        </div>
+      </div>
+      <!-- Créditos de recursos externos -->
+      <div class="footer__credits">
+        <div class="container">
+          <p class="footer__credits-text">
+            <strong>Créditos:</strong>
+            Tipografia: <a href="https://fonts.google.com/specimen/Poppins" target="_blank" rel="noopener">Poppins</a>
+            e <a href="https://fonts.google.com/specimen/Merriweather" target="_blank" rel="noopener">Merriweather</a>
+            via <a href="https://fonts.google.com" target="_blank" rel="noopener">Google Fonts</a> (licença SIL Open Font License 1.1) ·
+            Ícones e ilustrações: emojis Unicode nativos do sistema · Animações: CSS3 puro, sem bibliotecas externas.
+          </p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 AgroFuturo · Desenvolvido para o Concurso Agrinho 2026 · Paraná, Brasil</p>
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>
